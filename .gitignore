@@ -81,3 +81,6 @@ fastlane/test_output
 fastlane/FastlaneRunner
 
 ConfigOverride.xcconfig
+
+# Daily Nightscout monitoring task output (generated, never committed)
+out/
